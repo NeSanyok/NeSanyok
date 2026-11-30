@@ -2,8 +2,7 @@
     Stole it from Daria Stanilevici and ALX-13. 
 -->
 
-<h1><b>I'm </b><a href="https://github.com/NeSanyok">Alexander</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"></h1>
-<br>
+<h1>I'm Alexander</h1>
 
 <!--
 Doesn't quite fit:
@@ -25,8 +24,6 @@ Doesn't quite fit:
 ### Skills
 ###### Languages & Syntax:
 [![My Languages](https://skillicons.dev/icons?i=js,rust)](http://127.0.0.1:8080)
-
-<img align=right width=310px alt="Unicorn" src="https://c.tenor.com/9gh-oa2u_FoAAAAC/tenor.gif"/>
 
 ###### Frontend Development:
 [![My Frontend](https://skillicons.dev/icons?i=react,html,css)](http://127.0.0.1:8080/)
@@ -55,4 +52,4 @@ Doesn't quite fit:
 </table>
 </p>
 
-<img width=100% height=500px alt="Unicorn" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
+<img alt="Unicorn" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
