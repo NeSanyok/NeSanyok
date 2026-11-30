@@ -51,4 +51,4 @@ Doesn't quite fit:
 </tr>
 </table>
 </p>
-<img alt="Uzbek" width="100%" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
+<img alt="Uzbek" width="50%" align="center" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
