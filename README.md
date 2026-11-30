@@ -16,13 +16,11 @@ Doesn't quite fit:
 
     
 ### A bit about myself 
-- I am a Nord Anglia Education student, currently halfway through my IGCSE, I am expanding my knowledge in both back-end and front-end development.
+- I am expanding my knowledge in both back-end and front-end development.
 - I’m currently learning:
   - *Rust*
   - *Arch linux*
-- Outside tech, I enjoy playing sum multiplayer crap, listening to my daily mixes and playing on piano from time to time.
-
-<img width=100% height=500px alt="Unicorn" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
+- Outside tech, I enjoy watching goy slop, here's my anime list: https://passportdex.com/ru/sachok.
 
 ### Skills
 ###### Languages & Syntax:
@@ -31,18 +29,18 @@ Doesn't quite fit:
 <img align=right width=310px alt="Unicorn" src="https://c.tenor.com/9gh-oa2u_FoAAAAC/tenor.gif"/>
 
 ###### Frontend Development:
-[![My Frontend](https://skillicons.dev/icons?i=react,html,css,ts)](http://127.0.0.1:8080/)
+[![My Frontend](https://skillicons.dev/icons?i=react,html,css)](http://127.0.0.1:8080/)
 
 ###### Backend & Frameworks:
-[![My Skills](https://skillicons.dev/icons?i=rust,actix)](http://127.0.0.1:8080)
+[![My Skills](https://skillicons.dev/icons?i=rust)](http://127.0.0.1:8080)
 
 ###### Development Tools:
 [![My Skills](https://skillicons.dev/icons?i=git,github,arch)](http://127.0.0.1:8080)
 
-###### Development Environments:
-[![My Skills](https://skillicons.dev/icons?i=vscode)](http://127.0.0.1:8080) <p>and zed! (I'm out of icons...)</p>
+###### Development Environment:
+[![My Skills](https://skillicons.dev/icons?i=vscode)](http://127.0.0.1:8080)
 
-### Github Stats
+### Github Stats (don't watch pls)
 <p align="center">
 <table align="center">
 <tr>
@@ -57,10 +55,4 @@ Doesn't quite fit:
 </table>
 </p>
 
-
-### Connect with me!
-<div>
-    <a href="https://t.me/NeSanyok">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/2048px-Telegram_2019_Logo.svg.png" alt="LinkedIn" width="35" height="35"/
-    </a>
-</div>
+<img width=100% height=500px alt="Unicorn" src="https://c.tenor.com/bH7txqsiZawAAAAd/tenor.gif"/>
